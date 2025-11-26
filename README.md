@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi 👋 I'm Sumana
 
-<!--
-**ssumona/ssumona** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Food and Nutrition graduate with research interests in public health, statistics, and business. In this GitHub account, I upload my code exercises.
 
-Here are some ideas to get you started:
+## Education
+**University of Dhaka**
+- **M.Sc. in Food and Nutrition** 
+- **B.Sc. in Food and Nutrition**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Professional & Research Experience
+
+- **Undergraduate Research Project**: "Food Behavior and Factors Influencing the Nutritional Status of Elderly Persons."
+- **Project Nutritionist** at Abul Khair Group, Dhaka, Bangladesh
+- **Research Intern** at CARe Medical College & Hospital, Dhaka, Bangladesh
+
+## Skills
+- **Data Analysis & Visualization using R**
+- **Process Evaluation & Optimization**
+- **MS Office Suite** (Excel, Word, PowerPoint)
